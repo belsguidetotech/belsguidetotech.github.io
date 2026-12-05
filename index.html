@@ -223,25 +223,6 @@ layout: null
       font-size: 12px;
     }
 
-    .event-meta {
-      margin: 0 0 5px;
-      color: var(--link);
-      font-size: 13px;
-      line-height: 1.35;
-    }
-
-    .event-note {
-      margin: 5px 0 0;
-      color: var(--body);
-      font-size: 13px;
-      line-height: 1.55;
-    }
-
-    .event-label {
-      color: #333;
-      font-weight: 650;
-    }
-
     .build-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -304,7 +285,6 @@ layout: null
 <body>
 {% assign profile = site.profile %}
 {% assign research = site.research %}
-{% assign events = site.events %}
 {% assign projects = site.projects %}
 
 <div class="page">
@@ -327,13 +307,13 @@ layout: null
 
     <nav aria-label="Primary navigation">
       <a href="#about">About</a>
-      <a href="#research">Research Experience</a>
-      <a href="#publications">Publications</a>
+      <a href="#research">{{ research.section_title | escape }}</a>
       <a href="#experience">Professional Experience</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#build">Selected Projects</a>
-      <a href="#engagement">Training &amp; Open-Source Engagement</a>
-      <a href="#community">Learn &amp; Connect</a>
+      <a href="#teaching">Teaching Experience</a>
+      <a href="#publications">Publication</a>
+      <a href="#build">{{ projects.section_title | escape }}</a>
+      <a href="#training">{{ site.training.section_title | escape }}</a>
+      <a href="#engagement">{{ site.engagement.section_title | escape }}</a>
     </nav>
   </aside>
 
@@ -351,7 +331,7 @@ layout: null
     </section>
 
     <section id="research">
-      <h2>{{ research.section_title }}</h2>
+      <h2>{{ research.section_title | escape }}</h2>
 
       {% for item in research.items %}
       <article class="entry compact-entry">
@@ -359,26 +339,6 @@ layout: null
         <div>
           <p class="title">{{ item.title | escape }}</p>
           <p class="sub">{{ item.organization | escape }}</p>
-        </div>
-      </article>
-      {% endfor %}
-    </section>
-
-    <section id="publications">
-      <h2>Publications &amp; Presentations</h2>
-      {% for item in site.publications %}
-      <article class="entry compact-entry">
-        <div class="date">{{ item.date | escape }}</div>
-        <div>
-          <p class="title">{{ item.title | escape }}</p>
-          <p class="sub">{{ item.venue | escape }}</p>
-          {% if item.paper_url or item.code_url %}
-          <p class="research-links">
-            {% if item.paper_url %}<a href="{{ item.paper_url | escape }}" target="_blank" rel="noopener">Poster</a>{% endif %}
-            {% if item.paper_url and item.code_url %} · {% endif %}
-            {% if item.code_url %}<a href="{{ item.code_url | escape }}" target="_blank" rel="noopener">Code</a>{% endif %}
-          </p>
-          {% endif %}
         </div>
       </article>
       {% endfor %}
@@ -411,6 +371,26 @@ layout: null
       {% endfor %}
     </section>
 
+    <section id="publications">
+      <h2>Publication</h2>
+      {% for item in site.publications %}
+      <article class="entry compact-entry">
+        <div class="date">{{ item.date | escape }}</div>
+        <div>
+          <p class="title">{{ item.title | escape }}</p>
+          <p class="sub">{{ item.venue | escape }}</p>
+          {% if item.paper_url or item.code_url %}
+          <p class="research-links">
+            {% if item.paper_url %}<a href="{{ item.paper_url | escape }}" target="_blank" rel="noopener">Poster</a>{% endif %}
+            {% if item.paper_url and item.code_url %} · {% endif %}
+            {% if item.code_url %}<a href="{{ item.code_url | escape }}" target="_blank" rel="noopener">Code</a>{% endif %}
+          </p>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </section>
+
     <section id="build">
       <h2>{{ projects.section_title | escape }}</h2>
       <div class="build-grid">
@@ -423,6 +403,16 @@ layout: null
       </div>
     </section>
 
+    <section id="training">
+      <h2>{{ site.training.section_title | escape }}</h2>
+      {% for item in site.training.items %}
+        <article class="engagement-item">
+          <p class="title">{{ item.title | escape }}</p>
+          <p class="desc">{{ item.description | escape }}</p>
+        </article>
+      {% endfor %}
+    </section>
+
     <section id="engagement">
       <h2>{{ site.engagement.section_title | escape }}</h2>
       {% for item in site.engagement.items %}
@@ -431,25 +421,14 @@ layout: null
           <p class="desc">{{ item.description | escape }}</p>
         </article>
       {% endfor %}
-    </section>
 
-    <section id="community">
-      <h2>{{ events.section_title }}</h2>
-      <p class="section-intro">{{ events.intro }}</p>
-
-      {% for item in events.items %}
-      <article class="entry">
-        <div class="date">{{ item.date }}</div>
+      {% for item in site.engagement.events %}
+      <article class="entry compact-entry">
+        <div class="date">{{ item.date | escape }}</div>
         <div>
-          <p class="title">{{ item.event }}</p>
+          <p class="title">{{ item.event | escape }}</p>
           {% if item.location or item.role %}
-          <p class="event-meta">{% if item.location %}{{ item.location | escape }}{% endif %}{% if item.location and item.role %} · {% endif %}{% if item.role %}{{ item.role | escape }}{% endif %}</p>
-          {% endif %}
-          {% if item.takeaway %}
-          <p class="event-note"><span class="event-label">What I took away:</span> {{ item.takeaway | escape }}</p>
-          {% endif %}
-          {% if item.impact %}
-          <p class="event-note"><span class="event-label">Impact on my work:</span> {{ item.impact | escape }}</p>
+          <p class="sub">{% if item.location %}{{ item.location | escape }}{% endif %}{% if item.location and item.role %} · {% endif %}{% if item.role %}{{ item.role | escape }}{% endif %}</p>
           {% endif %}
         </div>
       </article>
