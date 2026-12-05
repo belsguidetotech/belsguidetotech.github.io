@@ -92,15 +92,18 @@ teaching:
 training:
   section_title: How I Train
   items:
-  - title: Advanced Training
-    description: Coursework via TTIC and DeepLearning.AI; certificate training in PyTorch, Kubernetes, CUDA, and AWS.
+  - title: Coursework
+    description: TTIC and DeepLearning.AI
+  - title: Certificate Training
+    description: PyTorch, Kubernetes, CUDA, and AWS
 
 # Open-source and community participation
 engagement:
   section_title: How I Engage with Open-Source & Community
   items:
-  - title: Open-Source Engagement
+  - title: Engage with Open-Source
     description: Participation in the vLLM and SGLang communities.
+  community_title: Connect with Community
   events:
   - date: '2026'
     event: Supercomputing (SC)
