@@ -96,7 +96,7 @@ training:
 
 # Open-source and community participation
 engagement:
-  section_title: How I Engage with Open-Source & Community
+  section_title: How I Engage
   items:
   - title: Engage with Open-Source
     description: Participation in the vLLM and SGLang communities.
