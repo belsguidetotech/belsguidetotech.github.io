@@ -17,9 +17,6 @@ profile:
     institution: University of Chicago
   intro: My research explores AI for computing and computing for AI, with an emphasis on
     AI-driven systems discovery, software-hardware co-design, and reliable agentic systems.
-  systems_intro: At Argonne National Laboratory, I study autonomous RTL optimization.
-    At the University of Chicago, I investigate predictive modeling and safety evaluation
-    for long-horizon agents.
   research_interests:
   - AI & Computing
   - Software-Hardware Co-Design
