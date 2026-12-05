@@ -105,13 +105,13 @@ engagement:
     description: Participation in the vLLM and SGLang communities.
   community_title: Connect with Community
   events:
-  - date: '2026'
+  - date: Nov 2026
     event: Supercomputing (SC)
-    role: Attendee
+    location: Chicago
   - date: Aug 2026
     event: Agentic AI Summit
-    location: UC Berkeley
-  - date: '2026'
+    location: Berkeley
+  - date: Mar 2026
     event: NVIDIA GTC
     location: San Jose
 
