@@ -91,7 +91,7 @@ training:
   items:
   - title: Coursework
     description: TTIC and DeepLearning.AI
-  - title: Certificate Training
+  - title: Certificate
     description: PyTorch, Kubernetes, CUDA, and AWS
 
 # Open-source and community participation
@@ -99,7 +99,7 @@ engagement:
   section_title: How I Engage
   items:
   - title: Engage with Open-Source
-    description: Participation in the vLLM and SGLang communities.
+    description: vLLM and SGLang
   community_title: Connect with Community
   events:
   - date: Nov 2026
