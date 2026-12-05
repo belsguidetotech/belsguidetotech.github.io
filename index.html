@@ -242,6 +242,17 @@ layout: null
     .engagement-item:last-child { margin-bottom: 0; }
     .engagement-item .title { margin-bottom: 5px; }
 
+    .community-events { margin-top: 8px; }
+
+    .community-event {
+      padding: 10px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .community-event:last-child { padding-bottom: 0; }
+    .community-event .title { margin-bottom: 3px; font-size: 13px; }
+    .event-detail { font-size: 12px; color: var(--muted); }
+
     footer {
       padding-top: 8px;
       color: var(--muted);
@@ -321,7 +332,6 @@ layout: null
     <section id="about" class="about">
       <h2>About</h2>
       <p>{{ profile.intro }}</p>
-      <p>{{ profile.systems_intro }}</p>
 
       <div class="keywords" aria-label="Research and engineering interests">
         {% for interest in profile.research_interests %}
@@ -405,34 +415,39 @@ layout: null
 
     <section id="training">
       <h2>{{ site.training.section_title | escape }}</h2>
-      {% for item in site.training.items %}
-        <article class="engagement-item">
-          <p class="title">{{ item.title | escape }}</p>
+      <div class="build-grid">
+        {% for item in site.training.items %}
+        <article class="build-card">
+          <h3 class="title">{{ item.title | escape }}</h3>
           <p class="desc">{{ item.description | escape }}</p>
         </article>
-      {% endfor %}
+        {% endfor %}
+      </div>
     </section>
 
     <section id="engagement">
       <h2>{{ site.engagement.section_title | escape }}</h2>
-      {% for item in site.engagement.items %}
-        <article class="engagement-item">
-          <p class="title">{{ item.title | escape }}</p>
-          <p class="desc">{{ item.description | escape }}</p>
+      <div class="build-grid">
+        <article class="build-card">
+          {% for item in site.engagement.items %}
+          <div class="engagement-item">
+            <h3 class="title">{{ item.title | escape }}</h3>
+            <p class="desc">{{ item.description | escape }}</p>
+          </div>
+          {% endfor %}
         </article>
-      {% endfor %}
-
-      {% for item in site.engagement.events %}
-      <article class="entry compact-entry">
-        <div class="date">{{ item.date | escape }}</div>
-        <div>
-          <p class="title">{{ item.event | escape }}</p>
-          {% if item.location or item.role %}
-          <p class="sub">{% if item.location %}{{ item.location | escape }}{% endif %}{% if item.location and item.role %} · {% endif %}{% if item.role %}{{ item.role | escape }}{% endif %}</p>
-          {% endif %}
-        </div>
-      </article>
-      {% endfor %}
+        <article class="build-card">
+          <h3 class="title">{{ site.engagement.community_title | escape }}</h3>
+          <div class="community-events">
+            {% for item in site.engagement.events %}
+            <div class="community-event">
+              <p class="title">{{ item.event | escape }}</p>
+              <p class="desc event-detail">{{ item.date | escape }}{% if item.location %} · {{ item.location | escape }}{% endif %}{% if item.role %} · {{ item.role | escape }}{% endif %}</p>
+            </div>
+            {% endfor %}
+          </div>
+        </article>
+      </div>
     </section>
 
     <footer>

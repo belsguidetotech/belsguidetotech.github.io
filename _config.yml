@@ -17,9 +17,6 @@ profile:
     institution: University of Chicago
   intro: My research explores AI for computing and computing for AI, with an emphasis on
     AI-driven systems discovery, software-hardware co-design, and reliable agentic systems.
-  systems_intro: At Argonne National Laboratory, I study autonomous RTL optimization.
-    At the University of Chicago, I investigate predictive modeling and safety evaluation
-    for long-horizon agents.
   research_interests:
   - AI & Computing
   - Software-Hardware Co-Design
@@ -92,23 +89,26 @@ teaching:
 training:
   section_title: How I Train
   items:
-  - title: Advanced Training
-    description: Coursework via TTIC and DeepLearning.AI; certificate training in PyTorch, Kubernetes, CUDA, and AWS.
+  - title: Coursework
+    description: TTIC and DeepLearning.AI
+  - title: Certificate Training
+    description: PyTorch, Kubernetes, CUDA, and AWS
 
 # Open-source and community participation
 engagement:
-  section_title: How I Engage with Open-Source & Community
+  section_title: How I Engage
   items:
-  - title: Open-Source Engagement
+  - title: Engage with Open-Source
     description: Participation in the vLLM and SGLang communities.
+  community_title: Connect with Community
   events:
-  - date: '2026'
+  - date: Nov 2026
     event: Supercomputing (SC)
-    role: Attendee
+    location: Chicago
   - date: Aug 2026
     event: Agentic AI Summit
-    location: UC Berkeley
-  - date: '2026'
+    location: Berkeley
+  - date: Mar 2026
     event: NVIDIA GTC
     location: San Jose
 
