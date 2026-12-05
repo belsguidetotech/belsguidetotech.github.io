@@ -11,7 +11,7 @@ baseurl: ''
 profile:
   name: Qianqian He
   display_name: Qianqian (Bella) He
-  headline: AI & Computing · AI-Driven Systems Discovery
+  headline: AI & Computing · AI-Driven Systems Discovery · AI Evaluation & Safety
   education:
     degree: M.S. Computer Science
     institution: University of Chicago
@@ -82,8 +82,6 @@ publications:
   - date: '2026'
     title: 'QIAO-Bench: Predicting What Happens Next in Agent Workflows'
     venue: WM@Booth 2026 · Workshop Poster
-    paper_url: https://github.com/belsguidetotech/QIAO-Bench/blob/main/QIAO-Bench.pdf
-    code_url: https://github.com/belsguidetotech/QIAO-Bench
   - date: '2024'
     title: 'Explainable AI for Reliable Energy Consumption Forecasting: A SHAP-based Approach'
     venue: EIECT 2024 · Conference Paper
@@ -93,6 +91,15 @@ teaching:
     title: Teaching Assistant, Deep Learning Systems
     organization: The University of Chicago
 
+# Training and community participation
+engagement:
+  section_title: Training & Open-Source Engagement
+  items:
+  - title: Advanced Training
+    description: Coursework via TTIC and DeepLearning.AI; certificate training in PyTorch, Kubernetes, CUDA, and AWS.
+  - title: Open-Source Engagement
+    description: Participation in the vLLM and SGLang communities.
+
 # Events content
 events:
   section_title: Learn & Connect
@@ -100,13 +107,9 @@ events:
     AI systems in practice. I use these experiences to sharpen the questions I work on across agentic AI,
     benchmarking, safety, and ML systems.
   items:
-  - date: Sep 2026
-    event: WM@Booth (Poster Presenter · QIAO-Bench)
-    location: Chicago Booth
-    takeaway: Exploring when predictive representations of long-horizon trajectories become useful world
-      models for planning, monitoring, and control.
-    impact: Using the workshop to refine the path from one-step prediction toward multi-step prediction,
-      counterfactual reasoning, recovery, and closed-loop agent control.
+  - date: '2026'
+    event: Supercomputing (SC)
+    role: Attendee
   - date: Aug 2026
     event: Agentic AI Summit
     location: UC Berkeley
@@ -122,48 +125,17 @@ events:
     impact: Deepened my interest in GPU-aware ML infrastructure, high-performance computing, efficient serving,
       and scalable ML systems.
 
-# Builds content
-builds:
-  section_title: What I Build
-  # Add a public demo or repository URL to an item's url field when it is ready.
-  # Argonne source links should only be published with approval.
-  tracks:
-  - title: Energy-Aware RTL & Co-Design
-    description: Research at Argonne National Laboratory on efficient hardware and energy-aware systems.
-    items:
-    - name: Agent-Driven RTL Optimization
-      focus: EDA agents, automated synthesis, verification, and PPA evaluation · Demo coming soon
-      url: ''
-    - name: BIA Energy Demand Prediction
-      focus: Energy prediction and software-hardware co-design evaluation · Demo coming soon
-      url: ''
-  - title: Agent Benchmarking & Safety
-    description: Understanding, predicting, and improving the reliability of long-horizon AI agents.
-    items:
-    - name: QIAO-Bench
-      focus: JEPA-based trajectory prediction and recovery evaluation
-      url: https://github.com/belsguidetotech/QIAO-Bench
-    - name: TraceGuard
-      focus: Unsafe transition localization and provenance-aware safety evaluation · Demo coming soon
-      url: ''
-    - name: RecoverFlow
-      focus: Failure detection and recovery for long-horizon agents · Demo coming soon
-      url: ''
-  - title: ML Systems & Agent Security
-    description: Reproducible, efficient AI evaluation and inference infrastructure.
-    items:
-    - name: GPU Inference Optimization
-      focus: ONNX, CUDA-aware profiling, batching, and memory efficiency · Demo coming soon
-      url: ''
-    - name: Agent Security Red-Teaming
-      focus: Multi-step tool attacks, trace analysis, and reproducible failures · Demo coming soon
-      url: ''
-  - title: Applied Agentic & Distributed Systems
-    description: Forecasting, control, and service orchestration for real-world systems.
-    items:
-    - name: Distributed Energy Simulation
-      focus: FastAPI, Docker, fault-tolerant coordination, and agent control · Demo coming soon
-      url: ''
-    - name: Agentic Portfolio & Market Engine
-      focus: Event-driven forecasting, risk evaluation, and portfolio workflows · Demo coming soon
-      url: ''
+# Selected coursework projects (CV)
+projects:
+  section_title: Selected Projects
+  items:
+  - title: ML Systems & GPU Inference Optimization
+    description: Developed an ONNX-based inference and evaluation pipeline with graph validation, tensor encoding, batching, and parallel data loading; profiled memory layout, batching, kernel execution, and CPU/GPU transfers using CUDA-aware optimization.
+  - title: Distributed ML & Real-Time Sport Analytics Application
+    description: Built a Lambda-architecture MLB analytics application with Spark, HDFS, HBase, Kafka, Node.js, and React on AWS, integrating 10 GB of historical data and live events with predictive ML models.
+  - title: Distributed Energy Simulation & Agent Control Platform
+    description: Developed a containerized simulation platform with FastAPI and Docker, fault-tolerant service coordination, and state-action interfaces for reinforcement learning and trajectory logging.
+  - title: 'Agent Security Red-Teaming & Evaluation: Multi-Step Tool Attacks Challenge'
+    description: Evaluated tool-using agents across four security failure classes and two model families, capturing replayable trajectories to analyze unsafe transitions and intervention strategies.
+  - title: Agentic Portfolio Management and Predictive Market Engine
+    description: Architected an event-driven platform using ActiveMQ and Apache Camel, integrating market forecasting, uncertainty evaluation, and LLM tool calling for portfolio analysis and rebalancing.
