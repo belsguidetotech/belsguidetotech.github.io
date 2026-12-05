@@ -11,7 +11,7 @@ baseurl: ''
 profile:
   name: Qianqian He
   display_name: Qianqian (Bella) He
-  headline: AI & Computing · AI-Driven Systems Discovery · AI Evaluation & Safety
+  headline: AI & Computing · Software Systems & Hardware Verification · AI Evaluation & Safety
   education:
     degree: M.S. Computer Science
     institution: University of Chicago
@@ -38,9 +38,6 @@ profile:
     new_tab: true
   - label: LinkedIn
     url: https://www.linkedin.com/in/bella-h-63b15a2a8/
-    new_tab: true
-  - label: CV
-    url: assets/Qianqian(Bella)He_CV.pdf
     new_tab: true
   - label: Blog
     url: ''
@@ -91,43 +88,33 @@ teaching:
     title: Teaching Assistant, Deep Learning Systems
     organization: The University of Chicago
 
-# Training and community participation
-engagement:
-  section_title: Training & Open-Source Engagement
+# Training
+training:
+  section_title: How I Train
   items:
   - title: Advanced Training
     description: Coursework via TTIC and DeepLearning.AI; certificate training in PyTorch, Kubernetes, CUDA, and AWS.
+
+# Open-source and community participation
+engagement:
+  section_title: How I Engage with Open-Source & Community
+  items:
   - title: Open-Source Engagement
     description: Participation in the vLLM and SGLang communities.
-
-# Events content
-events:
-  section_title: Learn & Connect
-  intro: I learn through research workshops, developer communities, and conversations with people building
-    AI systems in practice. I use these experiences to sharpen the questions I work on across agentic AI,
-    benchmarking, safety, and ML systems.
-  items:
+  events:
   - date: '2026'
     event: Supercomputing (SC)
     role: Attendee
   - date: Aug 2026
     event: Agentic AI Summit
     location: UC Berkeley
-    takeaway: 'Long-horizon agents need more than capability: evaluation, observability, reliability, and
-      safety become increasingly important as agents move into real workflows.'
-    impact: Strengthened my focus on trajectory analysis, benchmarking, failure detection, recovery, and
-      intervention.
   - date: '2026'
     event: NVIDIA GTC
     location: San Jose
-    takeaway: 'Agentic AI is the new operating system. Model capability increasingly depends on the systems underneath it: GPUs, efficient inference,
-      distributed infrastructure, and reliable data pipelines.'
-    impact: Deepened my interest in GPU-aware ML infrastructure, high-performance computing, efficient serving,
-      and scalable ML systems.
 
 # Selected coursework projects (CV)
 projects:
-  section_title: Selected Projects
+  section_title: What I Built
   items:
   - title: ML Systems & GPU Inference Optimization
     description: Developed an ONNX-based inference and evaluation pipeline with graph validation, tensor encoding, batching, and parallel data loading; profiled memory layout, batching, kernel execution, and CPU/GPU transfers using CUDA-aware optimization.
