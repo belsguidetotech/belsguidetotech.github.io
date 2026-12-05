@@ -91,7 +91,7 @@ training:
   items:
   - title: Coursework
     description: TTIC and DeepLearning.AI
-  - title: Certificate Training
+  - title: Certificate
     description: PyTorch, Kubernetes, CUDA, and AWS
 
 # Open-source and community participation
