@@ -257,16 +257,9 @@ layout: null
 
     .build-card .title { margin-bottom: 5px; }
 
-    .track-list {
-      margin: 10px 0 0;
-      padding-left: 18px;
-      color: var(--body);
-      font-size: 12px;
-      line-height: 1.55;
-    }
-
-    .track-list li { margin: 4px 0; }
-    .track-list strong { color: #333; font-weight: 650; }
+    .engagement-item { margin-bottom: 14px; }
+    .engagement-item:last-child { margin-bottom: 0; }
+    .engagement-item .title { margin-bottom: 5px; }
 
     footer {
       padding-top: 8px;
@@ -312,7 +305,7 @@ layout: null
 {% assign profile = site.profile %}
 {% assign research = site.research %}
 {% assign events = site.events %}
-{% assign builds = site.builds %}
+{% assign projects = site.projects %}
 
 <div class="page">
   <aside class="sidebar">
@@ -338,7 +331,8 @@ layout: null
       <a href="#publications">Publications</a>
       <a href="#experience">Professional Experience</a>
       <a href="#teaching">Teaching</a>
-      <a href="#build">What I Build</a>
+      <a href="#build">Selected Projects</a>
+      <a href="#engagement">Training &amp; Open-Source Engagement</a>
       <a href="#community">Learn &amp; Connect</a>
     </nav>
   </aside>
@@ -418,29 +412,25 @@ layout: null
     </section>
 
     <section id="build">
-      <h2>{{ builds.section_title }}</h2>
-
+      <h2>{{ projects.section_title | escape }}</h2>
       <div class="build-grid">
-        {% for track in builds.tracks %}
+        {% for item in projects.items %}
         <article class="build-card">
-          <p class="title">{{ track.title }}</p>
-          <p class="desc">{{ track.description }}</p>
-
-          <ul class="track-list">
-            {% for item in track.items %}
-            <li>
-              {% if item.url %}
-                <strong><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}</a></strong>
-              {% else %}
-                <strong>{{ item.name }}</strong>
-              {% endif %}
-              — {{ item.focus }}
-            </li>
-            {% endfor %}
-          </ul>
+          <p class="title">{{ item.title | escape }}</p>
+          <p class="desc">{{ item.description | escape }}</p>
         </article>
         {% endfor %}
       </div>
+    </section>
+
+    <section id="engagement">
+      <h2>{{ site.engagement.section_title | escape }}</h2>
+      {% for item in site.engagement.items %}
+        <article class="engagement-item">
+          <p class="title">{{ item.title | escape }}</p>
+          <p class="desc">{{ item.description | escape }}</p>
+        </article>
+      {% endfor %}
     </section>
 
     <section id="community">
@@ -452,9 +442,15 @@ layout: null
         <div class="date">{{ item.date }}</div>
         <div>
           <p class="title">{{ item.event }}</p>
-          <p class="event-meta">{{ item.location }} · {{ item.role }}</p>
-          <p class="event-note"><span class="event-label">What I took away:</span> {{ item.takeaway }}</p>
-          <p class="event-note"><span class="event-label">Impact on my work:</span> {{ item.impact }}</p>
+          {% if item.location or item.role %}
+          <p class="event-meta">{% if item.location %}{{ item.location | escape }}{% endif %}{% if item.location and item.role %} · {% endif %}{% if item.role %}{{ item.role | escape }}{% endif %}</p>
+          {% endif %}
+          {% if item.takeaway %}
+          <p class="event-note"><span class="event-label">What I took away:</span> {{ item.takeaway | escape }}</p>
+          {% endif %}
+          {% if item.impact %}
+          <p class="event-note"><span class="event-label">Impact on my work:</span> {{ item.impact | escape }}</p>
+          {% endif %}
         </div>
       </article>
       {% endfor %}
