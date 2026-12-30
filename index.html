@@ -56,19 +56,24 @@ layout: null
       scrollbar-width: thin;
     }
 
-    .photo {
-      width: 180px;
+    .photo-frame {
+      width: 200px;
+      height: 200px;
       max-width: 100%;
-      height: 216px;
-      border-radius: 8px;
-      object-fit: cover;
-      object-position: center top;
-      display: block;
+      border-radius: 50%;
+      overflow: hidden;
       background: #fff;
       margin: 0 0 18px;
     }
 
-    .photo[hidden] { display: none; }
+    .photo-frame[hidden] { display: none; }
+
+    .photo {
+      display: block;
+      width: 88%;
+      height: auto;
+      margin: 0 auto;
+    }
 
     h1 {
       margin: 0 0 5px;
@@ -269,9 +274,9 @@ layout: null
         margin-bottom: 32px;
       }
 
-      .photo {
-        width: 150px;
-        height: 180px;
+      .photo-frame {
+        width: 168px;
+        height: 168px;
       }
 
       nav {
@@ -298,7 +303,9 @@ layout: null
 
 <div class="page">
   <aside class="sidebar">
-    <img class="photo" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="{{ profile.display_name | escape }}" onerror="this.hidden = true" />
+    <div class="photo-frame">
+      <img class="photo" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="{{ profile.display_name | escape }}" onerror="this.parentElement.hidden = true" />
+    </div>
 
     <h1>{{ profile.display_name | escape }}</h1>
     <p class="role">{{ profile.headline | escape }}</p>
