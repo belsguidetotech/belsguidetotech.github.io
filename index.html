@@ -16,9 +16,9 @@ layout: null
       --line: #e8e8e8;
       --soft: #f6f6f6;
       --link: #2166c2;
-      --sidebar: 270px;
+      --sidebar: 310px;
       --content: 720px;
-      --gap: 54px;
+      --gap: 42px;
     }
 
     * { box-sizing: border-box; }
@@ -41,7 +41,7 @@ layout: null
       display: grid;
       grid-template-columns: var(--sidebar) minmax(0, var(--content));
       column-gap: var(--gap);
-      max-width: calc(var(--sidebar) + var(--content) + var(--gap));
+      max-width: calc(var(--sidebar) + var(--content) + var(--gap) + 48px);
       margin: 0 auto;
       padding: 42px 24px 52px;
       align-items: start;
@@ -53,6 +53,7 @@ layout: null
       align-self: start;
       max-height: calc(100vh - 48px);
       overflow-y: auto;
+      overflow-x: hidden;
       scrollbar-width: thin;
     }
 
@@ -70,7 +71,7 @@ layout: null
 
     .photo {
       display: block;
-      width: 88%;
+      width: 84%;
       height: auto;
       margin: 0 auto;
     }
@@ -98,6 +99,7 @@ layout: null
 
     .links {
       display: flex;
+      justify-content: center;
       flex-wrap: wrap;
       gap: 8px 14px;
       margin: 0 0 26px;
@@ -276,6 +278,11 @@ layout: null
       .photo-frame {
         width: 168px;
         height: 168px;
+      }
+
+      .role,
+      .school {
+        font-size: clamp(10px, 3.5vw, 12px);
       }
 
       nav {
