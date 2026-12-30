@@ -79,15 +79,16 @@ layout: null
 
     .role {
       margin: 0 0 4px;
-      max-width: 220px;
-      font-size: 14px;
+      font-size: 12px;
+      line-height: 1.45;
       color: #333;
     }
 
     .school {
-      margin: 0 0 22px;
-      font-size: 13px;
-      color: var(--muted);
+      margin: 0 0 18px;
+      font-size: 12px;
+      line-height: 1.45;
+      color: #666;
     }
 
     .links {
@@ -299,8 +300,8 @@ layout: null
     <img class="photo" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="{{ profile.display_name | escape }}" onerror="this.hidden = true" />
 
     <h1>{{ profile.display_name | escape }}</h1>
-    <p class="role">{{ profile.headline }}</p>
-    <p class="school">{{ profile.education.degree }} · {{ profile.education.institution }}</p>
+    <p class="role">{{ profile.headline | escape }}</p>
+    <p class="school">{{ profile.education.degree | escape }} at {{ profile.education.institution | escape }}</p>
 
     <div class="links" aria-label="Profile links">
       {% for link in profile.links %}

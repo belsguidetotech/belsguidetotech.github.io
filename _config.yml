@@ -11,9 +11,9 @@ baseurl: ''
 profile:
   name: Qianqian (Bella) He
   display_name: Qianqian (Bella) He
-  headline: AI & computing, Software-hardware co-design, AI Evaluation & Safety
+  headline: ML researcher at Argonne National Laboratory
   education:
-    degree: M.S. Computer Science
+    degree: MSCS
     institution: University of Chicago
   intro: I build reliable AI systems for hardware design and scientific discovery, optimize AI workloads for high performance computing, and evaluate and verify agents for benchmarking and safety.
   research_interests:
