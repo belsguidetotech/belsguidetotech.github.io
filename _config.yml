@@ -95,10 +95,10 @@ engagement:
   items:
   - tag: Open-source
     description: vLLM, SGLang
-  community_tag: Community
+  community_tag: Event
   events:
   - date: Nov 2026
-    event: SC
+    event: Supercomputing
     location: Chicago
   - date: Aug 2026
     event: Agentic AI Summit
