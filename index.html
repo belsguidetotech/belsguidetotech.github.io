@@ -64,6 +64,8 @@ layout: null
       margin: 0 0 20px;
     }
 
+    .photo[hidden] { display: none; }
+
     h1 {
       margin: 0 0 5px;
       font-size: 22px;
@@ -237,6 +239,7 @@ layout: null
     }
 
     .build-card .title { margin-bottom: 5px; }
+    .build-card .category-tag { margin: 0 0 9px; font-weight: 600; }
 
     .engagement-item { margin-bottom: 14px; }
     .engagement-item:last-child { margin-bottom: 0; }
@@ -300,9 +303,9 @@ layout: null
 
 <div class="page">
   <aside class="sidebar">
-    <img class="photo" src="assets/images/profile.jpg" alt="{{ profile.display_name | escape }}" />
+    <img class="photo" src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="{{ profile.display_name | escape }}" onerror="this.hidden = true" />
 
-    <h1>{{ profile.name }}</h1>
+    <h1>{{ profile.display_name | escape }}</h1>
     <p class="role">{{ profile.headline }}</p>
     <p class="school">{{ profile.education.degree }} · {{ profile.education.institution }}</p>
 
@@ -418,7 +421,7 @@ layout: null
       <div class="build-grid">
         {% for item in site.training.items %}
         <article class="build-card">
-          <h3 class="title">{{ item.title | escape }}</h3>
+          <span class="mini-tag category-tag">{{ item.tag | escape }}</span>
           <p class="desc">{{ item.description | escape }}</p>
         </article>
         {% endfor %}
@@ -431,18 +434,18 @@ layout: null
         <article class="build-card">
           {% for item in site.engagement.items %}
           <div class="engagement-item">
-            <h3 class="title">{{ item.title | escape }}</h3>
+            <span class="mini-tag category-tag">{{ item.tag | escape }}</span>
             <p class="desc">{{ item.description | escape }}</p>
           </div>
           {% endfor %}
         </article>
         <article class="build-card">
-          <h3 class="title">{{ site.engagement.community_title | escape }}</h3>
+          <span class="mini-tag category-tag">{{ site.engagement.community_tag | escape }}</span>
           <div class="community-events">
             {% for item in site.engagement.events %}
             <div class="community-event">
               <p class="title">{{ item.event | escape }}</p>
-              <p class="desc event-detail">{{ item.date | escape }}{% if item.location %} · {{ item.location | escape }}{% endif %}{% if item.role %} · {{ item.role | escape }}{% endif %}</p>
+              <p class="desc event-detail">{{ item.date | escape }}{% if item.location %}, {{ item.location | escape }}{% endif %}{% if item.role %}, {{ item.role | escape }}{% endif %}</p>
             </div>
             {% endfor %}
           </div>
@@ -451,7 +454,7 @@ layout: null
     </section>
 
     <footer>
-      © 2026 {{ profile.display_name }} · <a href="mailto:bellahe@uchicago.edu">bellahe@uchicago.edu</a>
+      © 2026 {{ profile.display_name | escape }}
     </footer>
   </main>
 </div>

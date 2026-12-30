@@ -1,7 +1,7 @@
 theme: jekyll-theme-minimal
 title: Qianqian (Bella) He
-description: Argonne National Laboratory research assistant and UChicago AI/ML researcher working on
-  agentic RTL optimization, energy-aware software-hardware co-design, agent safety, and ML systems.
+description: Qianqian (Bella) He — AI systems for hardware design and scientific discovery,
+  high-performance computing, agent evaluation and safety.
 url: https://belsguidetotech.github.io
 baseurl: ''
 
@@ -9,23 +9,19 @@ baseurl: ''
 
 # Profile content
 profile:
-  name: Qianqian He
+  name: Qianqian (Bella) He
   display_name: Qianqian (Bella) He
-  headline: AI & Computing · Software Systems & Hardware Verification · AI Evaluation & Safety
+  headline: AI & computing, Software-hardware co-design, AI Evaluation & Safety
   education:
     degree: M.S. Computer Science
     institution: University of Chicago
-  intro: My research explores AI for computing and computing for AI, with an emphasis on
-    AI-driven systems discovery, software-hardware co-design, and reliable agentic systems.
+  intro: I build reliable AI systems for hardware design and scientific discovery, optimize AI workloads for high performance computing, and evaluate and verify agents for benchmarking and safety.
   research_interests:
   - AI & Computing
   - Software-Hardware Co-Design
-  - Computer Systems
-  - GPU Optimization
   - Energy-Efficient Computing
   - Long-Horizon Agent Evaluation & Safety
   - Physical AI & Robotics
-  - Human-AI Interaction
   links:
   - label: Email
     url: mailto:bellahe@uchicago.edu
@@ -41,6 +37,9 @@ profile:
     new_tab: true
     note: Public Notion blog — add URL when ready
   experience:
+  - date: Jan 2027 – Present
+    title: ML Research
+    company: Argonne National Laboratory
   - date: Jan 2024 – Aug 2025
     title: Data Scientist
     company: Trina Solar Co., Ltd.
@@ -62,7 +61,7 @@ research:
     title: 'RTLRecipe: Multi-Agent System for Chip Design'
     organization: Argonne National Laboratory
   - date: Jun 2026 – Present
-    title: 'QIAO-Bench & TraceGuard: Predictive Modeling and Safety Evaluation for Agents'
+    title: 'QIAO-Bench & TraceGuard: Agent Evaluation and Safety'
     organization: The University of Chicago
   - date: Aug 2024 – Nov 2024
     title: SHAP-Based Explainable AI for Reliable Energy Consumption Forecasting
@@ -87,20 +86,20 @@ teaching:
 
 # Training
 training:
-  section_title: How I Train
+  section_title: Training
   items:
-  - title: Coursework
-    description: TTIC and DeepLearning.AI
-  - title: Certificate
-    description: PyTorch, Kubernetes, CUDA, and AWS
+  - tag: Coursework
+    description: TTIC, DeepLearning.AI
+  - tag: Certificate
+    description: PyTorch, Kubernetes, CUDA, AWS
 
 # Open-source and community participation
 engagement:
-  section_title: How I Engage
+  section_title: Community
   items:
-  - title: Engage with Open-Source
-    description: vLLM and SGLang
-  community_title: Connect with Community
+  - tag: Open-source
+    description: vLLM, SGLang
+  community_tag: Community
   events:
   - date: Nov 2026
     event: Supercomputing (SC)
@@ -114,15 +113,15 @@ engagement:
 
 # Selected coursework projects (CV)
 projects:
-  section_title: What I Built
+  section_title: Project
   items:
   - title: ML Systems & GPU Inference Optimization
-    description: Developed an ONNX-based inference and evaluation pipeline with graph validation, tensor encoding, batching, and parallel data loading; profiled memory layout, batching, kernel execution, and CPU/GPU transfers using CUDA-aware optimization.
+    description: An ONNX inference and evaluation pipeline optimizes GPU performance through CUDA-aware profiling, batching, parallel data loading.
   - title: Distributed ML & Real-Time Sport Analytics Application
-    description: Built a Lambda-architecture MLB analytics application with Spark, HDFS, HBase, Kafka, Node.js, and React on AWS, integrating 10 GB of historical data and live events with predictive ML models.
+    description: A real-time MLB analytics platform combines Spark, HDFS, HBase, Kafka, Node.js, React, AWS with predictive ML for live sports data.
   - title: Distributed Energy Simulation & Agent Control Platform
-    description: Developed a containerized simulation platform with FastAPI and Docker, fault-tolerant service coordination, and state-action interfaces for reinforcement learning and trajectory logging.
+    description: A distributed energy simulation platform uses FastAPI, Docker, reinforcement learning interfaces for fault-tolerant agent control.
   - title: 'Agent Security Red-Teaming & Evaluation: Multi-Step Tool Attacks Challenge'
-    description: Evaluated tool-using agents across four security failure classes and two model families, capturing replayable trajectories to analyze unsafe transitions and intervention strategies.
+    description: An agent security evaluation project uses multi-step tool attacks, replayable trajectories, cross-model benchmarking to identify unsafe behavior.
   - title: Agentic Portfolio Management and Predictive Market Engine
-    description: Architected an event-driven platform using ActiveMQ and Apache Camel, integrating market forecasting, uncertainty evaluation, and LLM tool calling for portfolio analysis and rebalancing.
+    description: An event-driven portfolio management platform uses ActiveMQ, Apache Camel, predictive ML, LLM tool calling for market analysis, rebalancing.
