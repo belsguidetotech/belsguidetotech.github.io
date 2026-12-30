@@ -49,9 +49,11 @@ layout: null
 
     .sidebar {
       position: sticky;
-      top: 42px;
+      top: 24px;
       align-self: start;
-      min-height: calc(100vh - 84px);
+      max-height: calc(100vh - 48px);
+      overflow-y: auto;
+      scrollbar-width: thin;
     }
 
     .photo {
@@ -59,6 +61,7 @@ layout: null
       height: 154px;
       border-radius: 50%;
       object-fit: cover;
+      object-position: center 12%;
       display: block;
       background: var(--soft);
       margin: 0 0 20px;
@@ -245,17 +248,6 @@ layout: null
     .engagement-item:last-child { margin-bottom: 0; }
     .engagement-item .title { margin-bottom: 5px; }
 
-    .community-events { margin-top: 8px; }
-
-    .community-event {
-      padding: 10px 0;
-      border-top: 1px solid var(--line);
-    }
-
-    .community-event:last-child { padding-bottom: 0; }
-    .community-event .title { margin-bottom: 3px; font-size: 13px; }
-    .event-detail { font-size: 12px; color: var(--muted); }
-
     footer {
       padding-top: 8px;
       color: var(--muted);
@@ -270,7 +262,8 @@ layout: null
 
       .sidebar {
         position: static;
-        min-height: auto;
+        max-height: none;
+        overflow: visible;
         margin-bottom: 32px;
       }
 
@@ -441,14 +434,7 @@ layout: null
         </article>
         <article class="build-card">
           <span class="mini-tag category-tag">{{ site.engagement.community_tag | escape }}</span>
-          <div class="community-events">
-            {% for item in site.engagement.events %}
-            <div class="community-event">
-              <p class="title">{{ item.event | escape }}</p>
-              <p class="desc event-detail">{{ item.date | escape }}{% if item.location %}, {{ item.location | escape }}{% endif %}{% if item.role %}, {{ item.role | escape }}{% endif %}</p>
-            </div>
-            {% endfor %}
-          </div>
+          <p class="desc">{% for item in site.engagement.events %}{{ item.event | escape }}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
         </article>
       </div>
     </section>
