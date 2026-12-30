@@ -57,14 +57,16 @@ layout: null
     }
 
     .photo {
-      width: 154px;
-      height: 154px;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: center 12%;
+      width: 180px;
+      max-width: 100%;
+      height: auto;
+      aspect-ratio: 2544 / 3852;
+      border-radius: 8px;
+      object-fit: contain;
+      object-position: center;
       display: block;
-      background: var(--soft);
-      margin: 0 0 20px;
+      background: #fff;
+      margin: 0 0 18px;
     }
 
     .photo[hidden] { display: none; }
@@ -269,8 +271,8 @@ layout: null
       }
 
       .photo {
-        width: 132px;
-        height: 132px;
+        width: 150px;
+        height: auto;
       }
 
       nav {
